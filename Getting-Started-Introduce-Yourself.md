@@ -1,6 +1,6 @@
 It’s important for us to get to know a little about each other as we work together to effectively create and manage 1Hive
 
-Please use [this thread](https://forum.1hive.org/t/introduce-yourself-to-1hive-thread/130) to introduce yourself 😏 
+Please use this thread<sup>[1](https://forum.1hive.org/t/introduce-yourself-to-1hive-thread/130)</sup> to introduce yourself 😏 
 
 ### Things to potentially include:
 
@@ -11,3 +11,6 @@ Please use [this thread](https://forum.1hive.org/t/introduce-yourself-to-1hive-t
     1. intellectual, 
     1. professional, and 
     1. academic interests
+
+### References:
+1. [Introduce Yourself to 1Hive Thread](https://forum.1hive.org/t/introduce-yourself-to-1hive-thread/130). Eth_Man, _1Hive Discourse_
