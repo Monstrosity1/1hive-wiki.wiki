@@ -2,8 +2,10 @@
 * [Home](https://github.com/Monstrosity1/1hive-wiki/wiki)
 
 **Announcements**
-* Getting Started
-* Welcome
+
+**Getting Started**
+
+* [Welcome](https://github.com/Monstrosity1/1hive-wiki/wiki/Welcome-to-1Hive)
 * Introduce Yourself
 * Jump Starter for Beeginners
 * How Can You Help?
