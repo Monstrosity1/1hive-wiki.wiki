@@ -62,3 +62,6 @@ If the dispute resolves in favor of the proposer the proposal will be unlocked a
 The 1Hive Contributor Covenant is adapted from the Contributor [Covenant](https://www.contributor-covenant.org/) , version 2.0, available at [Covenant v2.0](https://www.contributor-covenant.org/version/2/0/code_of_conduct.html)
 Community Impact Guidelines were inspired by [Mozilla’s code of conduct enforcement ladder](https://github.com/mozilla/diversity).
 For answers to common questions about this code of conduct, see the [FAQ](https://www.contributor-covenant.org/faq). [Translations](https://www.contributor-covenant.org/translations) .
+
+### References:
+1. [Welcome to 1Hive](https://forum.1hive.org/t/welcome-to-1hive/7). Community, _1Hive Discourse_
