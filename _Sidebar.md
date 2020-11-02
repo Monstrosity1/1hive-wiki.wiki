@@ -6,7 +6,7 @@
 **Getting Started**
 
 * [Welcome](https://github.com/Monstrosity1/1hive-wiki/wiki/Welcome-to-1Hive)
-* Introduce Yourself
+* [Introduce Yourself](https://github.com/Monstrosity1/1hive-wiki/wiki/Getting-Started-Introduce-Yourself)
 * Jump Starter for Beeginners
 * How Can You Help?
 
