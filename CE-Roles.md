@@ -117,7 +117,11 @@ Bonus: So who is Seed :seedling: anyway?
 Seeds are often mistakenly referred to as “the devs” or “the founders”. Seeds are neither of these: Seeds are just some of the earliest community members who are still around. It is true that some of us are developers, and it is true that a lot of us are the primary contributors in many 1hive swarms, but we are not founders and we are not the devs.
 
 
+***
 
+
+
+***
 
 
 Current changes to the 1Hive Discord server and some ideas
