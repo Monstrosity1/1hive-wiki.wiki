@@ -1,4 +1,3 @@
-
 ## TL;DR:
 **Gardens**: community currencies with a voice.
 
