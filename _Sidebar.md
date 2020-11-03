@@ -27,7 +27,7 @@
 * Discord Emoji Weights
 
 **Community Engagement**
-* Roles & Responsibilities
+* [Roles & Responsibilities](CE-Roles)
 * Channels
   * **Garden**
     * [About](CE-Garden-About)
