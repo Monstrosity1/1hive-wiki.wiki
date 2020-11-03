@@ -31,7 +31,7 @@
 * Channels
   * **Garden**
     * [About](CE-Garden-About)
-    * [Policy & Standards](CE-Garden-Policy)
+    * [Issuance Policy](CE-Garden-Issuance-Policy)
     * Projects/Products & Systems Supported
     * Help Needed
   * Tulip
