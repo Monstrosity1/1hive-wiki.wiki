@@ -43,6 +43,7 @@
   * Terra
   * Buzz 
   * Luna
+
 **Understanding the Tech & Concepts (Just References)**
   * Farming/Liquidity Pools
   * Airdrops/Faucets
