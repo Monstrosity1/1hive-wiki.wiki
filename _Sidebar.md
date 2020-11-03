@@ -1,5 +1,5 @@
 **Wiki**
-* [Home](https://github.com/Monstrosity1/1hive-wiki/wiki)
+* [Home](Home)
 
 **Announcements**
 
