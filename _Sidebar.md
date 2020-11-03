@@ -35,51 +35,14 @@
     * Projects/Products & Systems Supported
     * Help Needed
   * Tulip
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Pollen 
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Flora 
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Celeste 
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Morphosis 
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Design
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Terra
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Buzz 
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
   * Luna
-    * About
-    * Policy & Standards
-    * Projects/Products & Systems Supported
-    * Help Needed
-
 **Understanding the Tech & Concepts (Just References)**
   * Farming/Liquidity Pools
   * Airdrops/Faucets
