@@ -30,7 +30,7 @@
 * Roles & Responsibilities
 * Channels
   * [Garden](CE-Garden)
-    * About
+    * [About](CE-Garden-About)
     * Policy & Standards
     * Projects/Products & Systems Supported
     * Help Needed
