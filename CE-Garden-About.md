@@ -1,3 +1,10 @@
+## TL;DR:
+**Gardens**: community currencies with a voice.
+
+  1. Economic alignment via token collateralization.
+  1. Anyone can permissionlessly enter and exit the org.
+  1. Signal preferences instead of making hard decisions.
+
 ## Motivation
 [Gardens](gardens-template) aim to support bottom-up grass roots coordination in decentralized networks. Anyone can come and go as they please. Members of the network can signal their preferences continuously.
 
