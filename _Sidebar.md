@@ -29,7 +29,7 @@
 **Community Engagement**
 * Roles & Responsibilities
 * Channels
-  * Garden
+  * [Garden](CE-Garden)
     * About
     * Policy & Standards
     * Projects/Products & Systems Supported
