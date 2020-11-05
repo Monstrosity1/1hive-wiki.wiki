@@ -1,4 +1,4 @@
-** Home/Welcome(Home)
+** [Home](Home)
 
 **Announcements**
 
