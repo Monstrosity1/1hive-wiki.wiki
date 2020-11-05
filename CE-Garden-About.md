@@ -66,5 +66,5 @@ KarmaDAO 6 is a Gardens DAO that issues tokens used to recognize awesome people 
   * :honeybee: 1Hive Discord 🌻gardens chat 1
   * :honeybee: 1Hive Keybase chat 1 #gardens channel
 
-
-https://forum.1hive.org/t/discussion-honey-issuance-policy/231
+### References:
+1. [Issuance Policy](https://forum.1hive.org/t/discussion-honey-issuance-policy/231). lkngtn, _1Hive Discourse_
