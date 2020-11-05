@@ -1,5 +1,3 @@
-# Translation plan
-
 ## Languages that will be translated first:
 - Spanish
 - French
