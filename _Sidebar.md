@@ -1,11 +1,8 @@
-**Wiki**
-* [Home](Home)
+** Home/Welcome(Home)
 
 **Announcements**
 
 **Getting Started**
-
-* Welcome
 * [Introduce Yourself](Getting-Started-Introduce-Yourself)
 * [Jump Starter for Beeginners](Getting-Started-Jump-Starter-for-Beginners)
 * [How Can You Help?](Getting-Started-How-Can-You-Help)
