@@ -1,5 +1,5 @@
 **Wiki**
-* [Home](Home/Welcome)
+* [Home](Home)
 
 **Announcements**
 
