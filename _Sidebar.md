@@ -8,7 +8,7 @@
 * Welcome
 * [Introduce Yourself](Getting-Started-Introduce-Yourself)
 * [Jump Starter for Beeginners](Getting-Started-Jump-Starter-for-Beginners)
-* [How Can You Help?](Getting-Started-How-Can-You-Help?)
+* [How Can You Help?](Getting-Started-How-Can-You-Help)
 
 **User Help**
 * Honey Faucet
