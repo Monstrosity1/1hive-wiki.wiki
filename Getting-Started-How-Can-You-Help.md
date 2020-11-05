@@ -1,0 +1,1 @@
+Still needed to be updated to include how someone who is new can actively help.
