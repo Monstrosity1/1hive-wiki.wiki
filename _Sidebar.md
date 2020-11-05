@@ -1,5 +1,7 @@
 [**Home**](Home)
 
+[**Translations**](Translations)
+
 **Announcements**
 
 **Getting Started**
