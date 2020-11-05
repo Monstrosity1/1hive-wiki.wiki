@@ -1,3 +1,4 @@
+# Welcome to 1Hive!
 **1Hive** is a community of web3 builders working to improve society using sufficiently decentralized magic internet money as a catalyst. 
 
 We issue and distribute our community currency, Honey, using conviction voting. Anyone can make proposals, and stake Honey to influence the direction of the project. 
