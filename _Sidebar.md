@@ -9,7 +9,7 @@
 * [Jump Starter for Beeginners](Getting-Started-Jump-Starter-for-Beginners)
 * [How Can You Help?](Getting-Started-How-Can-You-Help)
 
-**User Help**
+**5User Help**
 * Honey Faucet
 * xDai Transfer
 * xDai Faucet
@@ -25,7 +25,7 @@
 * Pollen Explorer
 * Discord Emoji Weights
 
-**Community Engagement**
+**6Community Engagement**
 * [Roles & Responsibilities](CE-Roles)
 * Channels
   * **Garden**
@@ -43,7 +43,7 @@
   * Buzz 
   * Luna
 
-**Understanding the Tech & Concepts (Just References)**
+**7Understanding the Tech & Concepts (Just References)**
   * Farming/Liquidity Pools
   * Airdrops/Faucets
   * Conviction Voting
@@ -51,6 +51,6 @@
   * Layer 2 Bridge
   * Dex
 
-[**FAQ**](FAQ)
+[**8FAQ**](FAQ)
 
-[**Community**](Community)
+[**9Community**](Community)
