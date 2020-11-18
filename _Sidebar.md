@@ -1,10 +1,10 @@
-[**Home**](Home)
+[**1Home**](Home)
 
-[**Translations**](Translations)
+[**2Translations**](Translations)
 
-**Announcements**
+**3Announcements**
 
-**Getting Started**
+**4Getting Started**
 * [Introduce Yourself](Getting-Started-Introduce-Yourself)
 * [Jump Starter for Beeginners](Getting-Started-Jump-Starter-for-Beginners)
 * [How Can You Help?](Getting-Started-How-Can-You-Help)
